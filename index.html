@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Budget Management</title>
+</head>
+<body>
+    <h1>Budget Management</h1>
+    <div class="wrapper">
+        <div id="income">
+            <h2>Income</h2>
+            <input type="number" id="income-amount" placeholder="Enter your income amount">
+            <input type="text" id="income-source" placeholder="Enter your income source">
+            <button type="button" id="add-income-button">Add Income</button>
+        </div>
+        <div id="expenses">
+            <h2>Expenses</h2>
+            <input type="text" id="expense-name" placeholder="Enter the expense name">
+            <input type="number" id="expense-amount" placeholder="Enter the expense amount">
+            <button type="button" id="add-expense-button">Add Expense</button>
+        </div>
+        <div class="output-container flex-space" id="total">
+            <div>
+                <p>Total Income(Rp)</p>
+                <span id="total-income-amount">0</span>
+            </div>
+            <div>
+                <p>Total Expenses(Rp)</p>
+                <span id="total-expense-amount">0</span>
+            </div>
+            <div>
+                <p>Estimated Savings(Rp)</p>
+                <span id="balance-amount">0</span>
+            </div>
+        </div>
+        <div id="sub-container-income" class="sub-container">
+            <div class="income-list">
+                <h3>Income List</h3>
+                <div class="income-list-container" id="income-list"></div>
+            </div>
+            <div class="expense-list">
+                <h3>Expense List</h3>
+                <div class="expense-list-container" id="expense-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
